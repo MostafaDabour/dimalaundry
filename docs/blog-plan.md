@@ -5,8 +5,7 @@ Status: `[ ]` to do, `[d]` drafted and waiting for review, `[x]` published (add 
 Each topic lists the search phrase it targets and the page it must link to.
 
 ## Queue
-- [d] Summer laundry in Dubai: sweat, sand and humidity | "laundry tips dubai summer" | /services/wash-and-fold
-- [ ] Ironing service vs pressing only: which do you need | "ironing service dubai" | /services/ironing
+- [d] Ironing service vs pressing only: which do you need | "ironing service dubai" | /services/ironing
 - [ ] How to wash and care for a ghutra and shemagh | "ghutra cleaning" | /services/abaya-kandura-cleaning
 - [ ] Ramadan laundry planning for families in Dubai | "ramadan laundry" | /services/abaya-kandura-cleaning
 - [ ] Duvet and pillow cleaning: how often and how | "duvet cleaning dubai" | /prices, /services/wash-and-fold
@@ -38,6 +37,7 @@ Each topic lists the search phrase it targets and the page it must link to.
 - [ ] Laundry near Sheikh Zayed Road and DIFC | "laundry sheikh zayed road" | /branches/sheikh-zayed-road
 - [ ] Laundry in Damac Hills and Aykon City | "laundry damac" | /branches/damac-aykon-city
 - [ ] How to read a laundry price list and avoid surprises | "laundry price list dubai" | /prices
+- [ ] Summer laundry in Dubai: sweat, sand and humidity | "laundry tips dubai summer" | /services/wash-and-fold (seasonal: hold until April)
 
 ## Published
 - [x] 2026-11-26 How to remove sweat stains and yellow marks from white shirts | "sweat stains white shirt" | /services/dry-cleaning
