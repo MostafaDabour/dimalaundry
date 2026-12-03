@@ -5,7 +5,7 @@ Status: `[ ]` to do, `[d]` drafted and waiting for review, `[x]` published (add 
 Each topic lists the search phrase it targets and the page it must link to.
 
 ## Queue
-- [ ] How to wash and care for a ghutra and shemagh | "ghutra cleaning" | /services/abaya-kandura-cleaning
+- [d] How to wash and care for a ghutra and shemagh | "ghutra cleaning" | /services/abaya-kandura-cleaning
 - [ ] Ramadan laundry planning for families in Dubai | "ramadan laundry" | /services/abaya-kandura-cleaning
 - [ ] Duvet and pillow cleaning: how often and how | "duvet cleaning dubai" | /prices, /services/wash-and-fold
 - [ ] How to care for silk, cashmere and wool in a hot climate | "dry clean silk dubai" | /services/dry-cleaning
