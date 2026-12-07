@@ -5,7 +5,7 @@ Status: `[ ]` to do, `[d]` drafted and waiting for review, `[x]` published (add 
 Each topic lists the search phrase it targets and the page it must link to.
 
 ## Queue
-- [ ] Ramadan laundry planning for families in Dubai | "ramadan laundry" | /services/abaya-kandura-cleaning
+- [d] Ramadan laundry planning for families in Dubai | "ramadan laundry" | /services/abaya-kandura-cleaning
 - [ ] Duvet and pillow cleaning: how often and how | "duvet cleaning dubai" | /prices, /services/wash-and-fold
 - [ ] How to care for silk, cashmere and wool in a hot climate | "dry clean silk dubai" | /services/dry-cleaning
 - [ ] Moving out in Dubai: getting curtains, carpets and sofas cleaned for handover | "move out cleaning curtains dubai" | /services/curtain-cleaning, /services/carpet-cleaning
