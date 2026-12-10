@@ -19,6 +19,11 @@ The owner reviews every post before it goes live. Never publish without the owne
   - Every price, branch, phone number, hour or service claim must come from `src/content.py` or `src/prices.json`. Never invent prices, statistics, awards, customer quotes or turnaround promises. If a fact is not in the repo, leave it out or phrase it as "ask the team".
   - 3 to 5 FAQs. 2 to 4 `links` to existing pages (use the pages listed for the topic, check they exist in `public/`).
   - Never use em dashes or en dashes. Plain, specific, no hype.
+- Commercial topics (any topic linking to a `/business` page) are written for the owner or manager who buys laundry, not for a household:
+  - Open with the operational problem the business has (linen running short, uniforms back late, stains on guest-facing items) and keep it practical: what to check, what to ask, what to plan.
+  - Use only the commercial facts in `src/content.py` (the `BUSINESS` entries, the Al Quoz centres, the commercial line). Commercial pricing is quoted per kg, per piece or per set depending on the business; never give B2B prices, discounts, contract terms or turnaround times that are not in the repo.
+  - End the last section with a clear next step: request a commercial quote on the matching `/business/<slug>` page, or call or WhatsApp the commercial team on +971 56 998 4493. Do not send business readers to the retail booking number.
+  - Link to the matching `/business/<slug>` page and to `/business`.
 - Mark the topic `[d]` in `docs/blog-plan.md`.
 
 ## 4. Build, check, push
