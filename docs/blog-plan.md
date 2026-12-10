@@ -5,7 +5,6 @@ Status: `[ ]` to do, `[d]` drafted and waiting for review, `[x]` published (add 
 Each topic lists the search phrase it targets and the page it must link to.
 
 ## Queue
-- [d] Duvet and pillow cleaning: how often and how | "duvet cleaning dubai" | /prices, /services/wash-and-fold
 - [ ] How to care for silk, cashmere and wool in a hot climate | "dry clean silk dubai" | /services/dry-cleaning
 - [ ] Moving out in Dubai: getting curtains, carpets and sofas cleaned for handover | "move out cleaning curtains dubai" | /services/curtain-cleaning, /services/carpet-cleaning
 - [ ] Mattress cleaning: dust mites, stains and odours | "mattress cleaning dubai" | /services/sofa-cleaning
@@ -37,6 +36,7 @@ Each topic lists the search phrase it targets and the page it must link to.
 - [ ] Summer laundry in Dubai: sweat, sand and humidity | "laundry tips dubai summer" | /services/wash-and-fold (seasonal: hold until April)
 
 ## Published
+- [x] 2026-12-10 Duvet and pillow cleaning: how often and how | "duvet cleaning dubai" | /prices, /services/wash-and-fold
 - [x] 2026-12-07 Ramadan laundry planning for families in Dubai | "ramadan laundry" | /services/abaya-kandura-cleaning
 - [x] 2026-12-03 How to wash and care for a ghutra and shemagh | "ghutra cleaning" | /services/abaya-kandura-cleaning
 - [x] 2026-11-30 Ironing service vs pressing only: which do you need | "ironing service dubai" | /services/ironing
