@@ -6,7 +6,7 @@ Status: `[ ]` to do, `[d]` drafted and waiting for review, `[x]` published (add 
 Each topic lists the search phrase it targets and the page it must link to.
 
 ## Queue
-- [ ] How to care for silk, cashmere and wool in a hot climate | "dry clean silk dubai" | /services/dry-cleaning
+- [d] How to care for silk, cashmere and wool in a hot climate | "dry clean silk dubai" | /services/dry-cleaning
 - [ ] How hotels cut linen costs without lowering standards | "hotel linen cost" | /business/hotels
 - [ ] Moving out in Dubai: getting curtains, carpets and sofas cleaned for handover | "move out cleaning curtains dubai" | /services/curtain-cleaning, /services/carpet-cleaning
 - [ ] How to choose a commercial laundry partner in Dubai: what to ask before you sign | "commercial laundry dubai" | /business, /business/hotels
