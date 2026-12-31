@@ -6,7 +6,7 @@ Status: `[ ]` to do, `[d]` drafted and waiting for review, `[x]` published (add 
 Each topic lists the search phrase it targets and the page it must link to.
 
 ## Queue
-- [ ] Mattress cleaning: dust mites, stains and odours | "mattress cleaning dubai" | /services/sofa-cleaning
+- [d] Mattress cleaning: dust mites, stains and odours | "mattress cleaning dubai" | /services/sofa-cleaning
 - [ ] Corporate uniform laundry programmes explained | "uniform laundry dubai" | /business/corporate-uniforms
 - [ ] Leather jacket and leather bag care in Dubai | "leather cleaning dubai" | /services/bag-cleaning
 - [ ] Gym and spa towel laundry: how often and how hot | "spa towel laundry dubai" | /business/salons-spas-gyms
